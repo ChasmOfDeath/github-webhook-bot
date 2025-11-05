@@ -1,0 +1,41 @@
+# Configuration files with secrets
+config/bot_config.json
+*.token
+*.key
+
+# Logs
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Runtime files
+*.pid
+webhook_bot.pid
+
+# Docker
+.dockerignore
+
+# Temporary files
+*.tmp
+*.temp
