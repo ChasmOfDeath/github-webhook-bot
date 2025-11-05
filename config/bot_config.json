@@ -1,0 +1,28 @@
+{
+    "discord": {
+        "webhook_url": "",
+        "enabled": true,
+        "mention_role": "",
+        "avatar_url": "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png"
+    },
+    "telegram": {
+        "bot_token": "",
+        "chat_id": "",
+        "enabled": true
+    },
+    "github": {
+        "secret": "",
+        "events": [
+            "push",
+            "pull_request",
+            "issues",
+            "release",
+            "star"
+        ]
+    },
+    "formatting": {
+        "include_commits": true,
+        "max_commits": 5,
+        "include_diff_stats": true
+    }
+}
